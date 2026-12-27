@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="900" height="340" role="img" aria-label="Jiehong Lin — Algorithmic Poetics &amp; Emergent Systems">
+  <defs>
+    <!-- Deep obsidian canvas gradient -->
+    <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0D12" />
+      <stop offset="50%" stop-color="#11151E" />
+      <stop offset="100%" stop-color="#0C0F14" />
+    </linearGradient>
+
+    <!-- Warm celestial gold & silver gradients -->
+    <linearGradient id="gold-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C8A97E" stop-opacity="0" />
+      <stop offset="30%" stop-color="#C8A97E" stop-opacity="0.65" />
+      <stop offset="70%" stop-color="#E6D5B8" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#C8A97E" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="mountain-1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C8A97E" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#0B0D12" stop-opacity="0.02" />
+    </linearGradient>
+
+    <linearGradient id="mountain-2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8B9BB4" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#0B0D12" stop-opacity="0.0" />
+    </linearGradient>
+
+    <radialGradient id="ambient-glow" cx="72%" cy="42%" r="36%">
+      <stop offset="0%" stop-color="#C8A97E" stop-opacity="0.16" />
+      <stop offset="55%" stop-color="#7B8FA6" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#0B0D12" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="moon-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F2E6D0" stop-opacity="0.95" />
+      <stop offset="65%" stop-color="#C8A97E" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#C8A97E" stop-opacity="0" />
+    </radialGradient>
+
+    <clipPath id="frame-clip">
+      <rect x="0" y="0" width="900" height="340" rx="14" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .serif-title {
+      font-family: Georgia, "Times New Roman", "Songti SC", "Noto Serif SC", serif;
+      fill: #F0EAE0;
+      letter-spacing: 0.24em;
+    }
+    .serif-sub {
+      font-family: Georgia, "Times New Roman", "Songti SC", "Noto Serif SC", serif;
+      fill: #C8A97E;
+      letter-spacing: 0.16em;
+    }
+    .mono-meta {
+      font-family: "Cascadia Code", "Fira Code", Consolas, "Courier New", monospace;
+      fill: #8A93A2;
+      letter-spacing: 0.14em;
+    }
+    .cn-epigraph {
+      font-family: "Songti SC", "STSong", "SimSun", Georgia, serif;
+      fill: #B5ADA0;
+      letter-spacing: 0.28em;
+    }
+    .seal-text {
+      font-family: "Songti SC", "STSong", "SimSun", Georgia, serif;
+      fill: #C85A48;
+      font-weight: 600;
+    }
+
+    @keyframes slowSpin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes reverseSpin {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    @keyframes gentleBreath {
+      0%, 100% { opacity: 0.35; }
+      50% { opacity: 0.9; }
+    }
+    @keyframes waveDrift {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+
+    .orbit-cw {
+      transform-origin: 675px 158px;
+      animation: slowSpin 90s linear infinite;
+    }
+    .orbit-ccw {
+      transform-origin: 675px 158px;
+      animation: reverseSpin 120s linear infinite;
+    }
+    .star-pulse-1 { animation: gentleBreath 5s ease-in-out infinite; }
+    .star-pulse-2 { animation: gentleBreath 7s ease-in-out 1.8s infinite; }
+    .star-pulse-3 { animation: gentleBreath 6s ease-in-out 3.1s infinite; }
+    .wave-float { animation: waveDrift 10s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#frame-clip)">
+    <!-- Canvas -->
+    <rect width="900" height="340" fill="url(#bg-dark)" />
+    <rect width="900" height="340" fill="url(#ambient-glow)" />
+
+    <!-- Subtle architectural gallery frame -->
+    <rect x="16" y="16" width="868" height="308" rx="8" fill="none" stroke="#C8A97E" stroke-opacity="0.16" stroke-width="1" />
+    <!-- Corner registration marks -->
+    <g stroke="#C8A97E" stroke-opacity="0.45" stroke-width="1">
+      <path d="M26 36 L26 26 L36 26" fill="none" />
+      <path d="M864 26 L874 26 L874 36" fill="none" />
+      <path d="M26 304 L26 314 L36 314" fill="none" />
+      <path d="M864 314 L874 314 L874 304" fill="none" />
+    </g>
+
+    <!-- Subtle vertical hairlines (golden-ratio editorial grid) -->
+    <line x1="64" y1="16" x2="64" y2="324" stroke="#FFFFFF" stroke-opacity="0.03" stroke-width="1" />
+    <line x1="518" y1="16" x2="518" y2="324" stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="1" />
+
+    <!-- Ink-wash / latent-space contour landscapes at bottom -->
+    <g class="wave-float">
+      <path d="M0 285 Q 140 245, 290 272 T 590 250 T 900 278 L 900 340 L 0 340 Z" fill="url(#mountain-2)" />
+      <path d="M0 302 Q 190 264, 380 294 T 730 262 T 900 290 L 900 340 L 0 340 Z" fill="url(#mountain-1)" />
+      <path d="M0 285 Q 140 245, 290 272 T 590 250 T 900 278" fill="none" stroke="#8B9BB4" stroke-opacity="0.22" stroke-width="0.9" />
+      <path d="M0 302 Q 190 264, 380 294 T 730 262 T 900 290" fill="none" stroke="#C8A97E" stroke-opacity="0.32" stroke-width="1" />
+    </g>
+
+    <!-- Right-side Celestial Astrolabe / Algorithmic Geometry -->
+    <g>
+      <!-- Static crosshairs -->
+      <line x1="675" y1="48" x2="675" y2="268" stroke="#C8A97E" stroke-opacity="0.12" stroke-width="0.8" />
+      <line x1="565" y1="158" x2="785" y2="158" stroke="#C8A97E" stroke-opacity="0.12" stroke-width="0.8" />
+
+      <!-- Outer rotating ring -->
+      <g class="orbit-cw">
+        <circle cx="675" cy="158" r="96" fill="none" stroke="#C8A97E" stroke-opacity="0.24" stroke-width="0.9" stroke-dasharray="3 6" />
+        <circle cx="675" cy="62" r="2.6" fill="#E6D5B8" />
+        <circle cx="771" cy="158" r="1.8" fill="#C8A97E" fill-opacity="0.7" />
+        <circle cx="607" cy="226" r="2.2" fill="#8B9BB4" />
+      </g>
+
+      <!-- Middle counter-rotating ring with tilted ellipse -->
+      <g class="orbit-ccw">
+        <circle cx="675" cy="158" r="68" fill="none" stroke="#E6D5B8" stroke-opacity="0.22" stroke-width="0.8" />
+        <ellipse cx="675" cy="158" rx="84" ry="34" transform="rotate(-28 675 158)" fill="none" stroke="#C8A97E" stroke-opacity="0.32" stroke-width="0.9" />
+        <circle cx="675" cy="90" r="2.2" fill="#C8A97E" />
+        <circle cx="675" cy="226" r="1.6" fill="#E6D5B8" />
+      </g>
+
+      <!-- Inner static geometric diamond & luminous core -->
+      <polygon points="675,122 711,158 675,194 639,158" fill="none" stroke="#C8A97E" stroke-opacity="0.36" stroke-width="0.9" />
+      <circle cx="675" cy="158" r="22" fill="url(#moon-glow)" opacity="0.28" />
+      <circle cx="675" cy="158" r="5.5" fill="#F0EAE0" />
+      <circle cx="675" cy="158" r="11" fill="none" stroke="#E6D5B8" stroke-opacity="0.45" stroke-width="0.8" />
+    </g>
+
+    <!-- Subtle starlight particles -->
+    <circle class="star-pulse-1" cx="556" cy="84" r="1.4" fill="#E6D5B8" />
+    <circle class="star-pulse-2" cx="812" cy="96" r="1.8" fill="#C8A97E" />
+    <circle class="star-pulse-3" cx="792" cy="236" r="1.5" fill="#F0EAE0" />
+    <circle class="star-pulse-1" cx="468" cy="76" r="1.2" fill="#8B9BB4" />
+
+    <!-- Left-side Curated Gallery Typography -->
+    <text x="64" y="66" class="mono-meta" font-size="10.5">ARCHIVE NO. 6137  ·  ALGORITHMIC POETICS</text>
+
+    <text x="64" y="144" class="serif-title" font-size="38" font-weight="400">JIEHONG LIN</text>
+
+    <!-- Delicate gold rule -->
+    <line x1="64" y1="166" x2="430" y2="166" stroke="url(#gold-line)" stroke-width="1" />
+
+    <text x="64" y="198" class="serif-sub" font-size="13.5" font-style="italic">Sculpting logic, compilers &amp; emergent intelligence.</text>
+
+    <text x="64" y="232" class="cn-epigraph" font-size="13">于方寸逻辑间，见万物涌现</text>
+
+    <!-- Minimalist Oriental Seal (印章) -->
+    <g transform="translate(284, 214)">
+      <rect x="0" y="0" width="24" height="24" rx="2.5" fill="none" stroke="#C85A48" stroke-width="1.3" stroke-opacity="0.88" />
+      <text x="12" y="16.5" text-anchor="middle" class="seal-text" font-size="13">林</text>
+    </g>
+
+    <!-- Quiet bottom coordinates -->
+    <text x="64" y="294" class="mono-meta" font-size="10" fill-opacity="0.85">ALGORITHMS  /  COMPILATION  /  PARALLELISM  /  LLMS</text>
+  </g>
+</svg>

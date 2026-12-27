@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="900" height="340" role="img" aria-label="Jiehong Lin — Algorithmic Poetics &amp; Emergent Systems">
+  <defs>
+    <!-- Warm rice-paper / gallery alabaster canvas -->
+    <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF8F3" />
+      <stop offset="50%" stop-color="#F4EFE6" />
+      <stop offset="100%" stop-color="#F8F5EE" />
+    </linearGradient>
+
+    <linearGradient id="bronze-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8C6D46" stop-opacity="0" />
+      <stop offset="28%" stop-color="#8C6D46" stop-opacity="0.55" />
+      <stop offset="72%" stop-color="#5C4934" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#8C6D46" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Oriental ink-wash mountains -->
+    <linearGradient id="ink-mountain-1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2C3038" stop-opacity="0.11" />
+      <stop offset="100%" stop-color="#FAF8F3" stop-opacity="0.0" />
+    </linearGradient>
+
+    <linearGradient id="ink-mountain-2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8C6D46" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#FAF8F3" stop-opacity="0.0" />
+    </linearGradient>
+
+    <radialGradient id="sun-wash" cx="72%" cy="42%" r="34%">
+      <stop offset="0%" stop-color="#C8A97E" stop-opacity="0.20" />
+      <stop offset="60%" stop-color="#D9CBB8" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#FAF8F3" stop-opacity="0" />
+    </radialGradient>
+
+    <clipPath id="frame-clip-light">
+      <rect x="0" y="0" width="900" height="340" rx="14" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .serif-title {
+      font-family: Georgia, "Times New Roman", "Songti SC", "Noto Serif SC", serif;
+      fill: #1C1E22;
+      letter-spacing: 0.24em;
+    }
+    .serif-sub {
+      font-family: Georgia, "Times New Roman", "Songti SC", "Noto Serif SC", serif;
+      fill: #7A5E3B;
+      letter-spacing: 0.16em;
+    }
+    .mono-meta {
+      font-family: "Cascadia Code", "Fira Code", Consolas, "Courier New", monospace;
+      fill: #6A6F78;
+      letter-spacing: 0.14em;
+    }
+    .cn-epigraph {
+      font-family: "Songti SC", "STSong", "SimSun", Georgia, serif;
+      fill: #4A4640;
+      letter-spacing: 0.28em;
+    }
+    .seal-text {
+      font-family: "Songti SC", "STSong", "SimSun", Georgia, serif;
+      fill: #FAF8F3;
+      font-weight: 600;
+    }
+
+    @keyframes slowSpin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes reverseSpin {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    @keyframes gentleBreath {
+      0%, 100% { opacity: 0.3; }
+      50% { opacity: 0.85; }
+    }
+    @keyframes waveDrift {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+
+    .orbit-cw {
+      transform-origin: 675px 158px;
+      animation: slowSpin 90s linear infinite;
+    }
+    .orbit-ccw {
+      transform-origin: 675px 158px;
+      animation: reverseSpin 120s linear infinite;
+    }
+    .star-pulse-1 { animation: gentleBreath 5s ease-in-out infinite; }
+    .star-pulse-2 { animation: gentleBreath 7s ease-in-out 1.8s infinite; }
+    .star-pulse-3 { animation: gentleBreath 6s ease-in-out 3.1s infinite; }
+    .wave-float { animation: waveDrift 10s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#frame-clip-light)">
+    <!-- Canvas -->
+    <rect width="900" height="340" fill="url(#bg-light)" />
+    <rect width="900" height="340" fill="url(#sun-wash)" />
+
+    <!-- Fine gallery border -->
+    <rect x="16" y="16" width="868" height="308" rx="8" fill="none" stroke="#8C6D46" stroke-opacity="0.22" stroke-width="1" />
+    <g stroke="#8C6D46" stroke-opacity="0.55" stroke-width="1">
+      <path d="M26 36 L26 26 L36 26" fill="none" />
+      <path d="M864 26 L874 26 L874 36" fill="none" />
+      <path d="M26 304 L26 314 L36 314" fill="none" />
+      <path d="M864 314 L874 314 L874 304" fill="none" />
+    </g>
+
+    <!-- Editorial hairlines -->
+    <line x1="64" y1="16" x2="64" y2="324" stroke="#1C1E22" stroke-opacity="0.04" stroke-width="1" />
+    <line x1="518" y1="16" x2="518" y2="324" stroke="#1C1E22" stroke-opacity="0.05" stroke-width="1" />
+
+    <!-- Ink-wash mountain contours -->
+    <g class="wave-float">
+      <path d="M0 285 Q 140 245, 290 272 T 590 250 T 900 278 L 900 340 L 0 340 Z" fill="url(#ink-mountain-2)" />
+      <path d="M0 302 Q 190 264, 380 294 T 730 262 T 900 290 L 900 340 L 0 340 Z" fill="url(#ink-mountain-1)" />
+      <path d="M0 285 Q 140 245, 290 272 T 590 250 T 900 278" fill="none" stroke="#8C6D46" stroke-opacity="0.25" stroke-width="0.9" />
+      <path d="M0 302 Q 190 264, 380 294 T 730 262 T 900 290" fill="none" stroke="#2C3038" stroke-opacity="0.28" stroke-width="1" />
+    </g>
+
+    <!-- Right-side Astrolabe / Geometric Print -->
+    <g>
+      <line x1="675" y1="48" x2="675" y2="268" stroke="#8C6D46" stroke-opacity="0.16" stroke-width="0.8" />
+      <line x1="565" y1="158" x2="785" y2="158" stroke="#8C6D46" stroke-opacity="0.16" stroke-width="0.8" />
+
+      <g class="orbit-cw">
+        <circle cx="675" cy="158" r="96" fill="none" stroke="#8C6D46" stroke-opacity="0.32" stroke-width="0.9" stroke-dasharray="3 6" />
+        <circle cx="675" cy="62" r="2.6" fill="#2C3038" />
+        <circle cx="771" cy="158" r="1.8" fill="#8C6D46" />
+        <circle cx="607" cy="226" r="2.2" fill="#B5483A" />
+      </g>
+
+      <g class="orbit-ccw">
+        <circle cx="675" cy="158" r="68" fill="none" stroke="#2C3038" stroke-opacity="0.22" stroke-width="0.8" />
+        <ellipse cx="675" cy="158" rx="84" ry="34" transform="rotate(-28 675 158)" fill="none" stroke="#8C6D46" stroke-opacity="0.42" stroke-width="0.9" />
+        <circle cx="675" cy="90" r="2.2" fill="#8C6D46" />
+        <circle cx="675" cy="226" r="1.6" fill="#2C3038" />
+      </g>
+
+      <polygon points="675,122 711,158 675,194 639,158" fill="none" stroke="#8C6D46" stroke-opacity="0.48" stroke-width="0.9" />
+      <circle cx="675" cy="158" r="5.5" fill="#1C1E22" />
+      <circle cx="675" cy="158" r="11" fill="none" stroke="#8C6D46" stroke-opacity="0.55" stroke-width="0.8" />
+    </g>
+
+    <!-- Subtle ink/gold flecks -->
+    <circle class="star-pulse-1" cx="556" cy="84" r="1.4" fill="#8C6D46" />
+    <circle class="star-pulse-2" cx="812" cy="96" r="1.8" fill="#B5483A" />
+    <circle class="star-pulse-3" cx="792" cy="236" r="1.5" fill="#2C3038" />
+    <circle class="star-pulse-1" cx="468" cy="76" r="1.2" fill="#8C6D46" />
+
+    <!-- Curated Gallery Typography -->
+    <text x="64" y="66" class="mono-meta" font-size="10.5">ARCHIVE NO. 6137  ·  ALGORITHMIC POETICS</text>
+
+    <text x="64" y="144" class="serif-title" font-size="38" font-weight="400">JIEHONG LIN</text>
+
+    <line x1="64" y1="166" x2="430" y2="166" stroke="url(#bronze-line)" stroke-width="1" />
+
+    <text x="64" y="198" class="serif-sub" font-size="13.5" font-style="italic">Sculpting logic, compilers &amp; emergent intelligence.</text>
+
+    <text x="64" y="232" class="cn-epigraph" font-size="13">于方寸逻辑间，见万物涌现</text>
+
+    <!-- Traditional Vermilion Seal (朱文印) -->
+    <g transform="translate(284, 214)">
+      <rect x="0" y="0" width="24" height="24" rx="2.5" fill="#B5483A" />
+      <text x="12" y="16.5" text-anchor="middle" class="seal-text" font-size="13">林</text>
+    </g>
+
+    <text x="64" y="294" class="mono-meta" font-size="10" fill-opacity="0.85">ALGORITHMS  /  COMPILATION  /  PARALLELISM  /  LLMS</text>
+  </g>
+</svg>
