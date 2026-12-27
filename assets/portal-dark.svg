@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 76" width="960" height="76" role="img" aria-label="Launch Interactive Quantum Observatory">
+  <defs>
+    <linearGradient id="portal-bg-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#070B16" />
+      <stop offset="50%" stop-color="#0E172A" />
+      <stop offset="100%" stop-color="#070B16" />
+    </linearGradient>
+    <linearGradient id="portal-border-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.3" />
+      <stop offset="50%" stop-color="#E2B979" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.3" />
+    </linearGradient>
+    <linearGradient id="portal-shimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="portal-clip-dark">
+      <rect x="0" y="0" width="960" height="76" rx="12" />
+    </clipPath>
+  </defs>
+  <style>
+    .p-title {
+      font-family: "Cascadia Code", "Fira Code", Consolas, monospace;
+      fill: #F1F5F9;
+      font-size: 13px;
+      letter-spacing: 0.2em;
+      font-weight: 600;
+    }
+    .p-sub {
+      font-family: "Songti SC", "STSong", "Segoe UI", sans-serif;
+      fill: #E2B979;
+      font-size: 11px;
+      letter-spacing: 0.16em;
+    }
+    .p-tag {
+      font-family: "Cascadia Code", "Fira Code", Consolas, monospace;
+      fill: #38BDF8;
+      font-size: 9.5px;
+      letter-spacing: 0.14em;
+    }
+    @keyframes shimmerMove {
+      0% { transform: translateX(-320px); }
+      100% { transform: translateX(1280px); }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 0.35; }
+      50% { opacity: 1; }
+    }
+    .shimmer { animation: shimmerMove 5.5s linear infinite; }
+    .dot-p { animation: pulseDot 2.2s ease-in-out infinite; }
+  </style>
+  <g clip-path="url(#portal-clip-dark)">
+    <rect width="960" height="76" fill="url(#portal-bg-dark)" />
+    <rect class="shimmer" x="0" y="0" width="240" height="76" fill="url(#portal-shimmer)" />
+    <path d="M 14 2 L 946 2 L 958 14 L 958 62 L 946 74 L 14 74 L 2 62 L 2 14 Z" fill="none" stroke="url(#portal-border-dark)" stroke-width="1.2" />
+
+    <!-- Left Live Beacon -->
+    <circle class="dot-p" cx="38" cy="38" r="5" fill="#38BDF8" />
+    <circle cx="38" cy="38" r="10" fill="none" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1" />
+    <text x="62" y="34" class="p-tag">INTERACTIVE PORTAL // LIVE</text>
+    <text x="62" y="51" class="p-sub">鼠标引力场 · 3D 量子星盘 · 可点击星图</text>
+
+    <!-- Center CTA -->
+    <text x="530" y="34" text-anchor="middle" class="p-title">ENTER QUANTUM OBSERVATORY ↗</text>
+    <text x="530" y="51" text-anchor="middle" class="p-tag" fill="#94A3B8">CLICK TO LAUNCH FULL-SCREEN MOUSE-INTERACTIVE EXPERIENCE</text>
+
+    <!-- Right Action Pill -->
+    <rect x="810" y="21" width="122" height="34" rx="6" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.7" stroke-width="1" />
+    <text x="871" y="42" text-anchor="middle" class="p-tag" font-weight="600">LAUNCH ⟫</text>
+  </g>
+</svg>
