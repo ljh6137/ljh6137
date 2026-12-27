@@ -1,121 +1,208 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" role="img" aria-label="Intellectual Atlas — Five Pillars of Exploration">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" role="img" aria-label="Neural-Compute Constellation — Five Pillars of Exploration">
   <defs>
-    <linearGradient id="atlas-bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0D1017" />
-      <stop offset="100%" stop-color="#121620" />
+    <linearGradient id="atlas-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05070E" />
+      <stop offset="50%" stop-color="#0A0F1E" />
+      <stop offset="100%" stop-color="#070B16" />
     </linearGradient>
-    <linearGradient id="conn-line-dark" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#C8A97E" stop-opacity="0.18" />
-      <stop offset="50%" stop-color="#E6D5B8" stop-opacity="0.55" />
-      <stop offset="100%" stop-color="#C8A97E" stop-opacity="0.18" />
-    </linearGradient>
-    <clipPath id="atlas-clip-dark">
-      <rect x="0" y="0" width="900" height="280" rx="12" />
+    <radialGradient id="atlas-glow" cx="50%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.14" />
+      <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#05070E" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="atlas-clip">
+      <rect x="0" y="0" width="960" height="360" rx="14" />
     </clipPath>
   </defs>
 
   <style>
     .kicker {
       font-family: "Cascadia Code", "Fira Code", Consolas, monospace;
-      fill: #8A93A2;
+      fill: #38BDF8;
       font-size: 10px;
-      letter-spacing: 0.2em;
+      letter-spacing: 0.22em;
+    }
+    .sub-kicker {
+      font-family: "Cascadia Code", "Fira Code", Consolas, monospace;
+      fill: #7C8DA6;
+      font-size: 8.5px;
+      letter-spacing: 0.14em;
     }
     .roman {
-      font-family: Georgia, "Times New Roman", serif;
-      fill: #C8A97E;
-      font-size: 11px;
-      letter-spacing: 0.15em;
+      font-family: "Cascadia Code", "Fira Code", Consolas, monospace;
+      font-size: 9.5px;
+      letter-spacing: 0.16em;
     }
-    .node-title {
+    .node-en {
       font-family: Georgia, "Times New Roman", serif;
-      fill: #F0EAE0;
-      font-size: 14px;
-      letter-spacing: 0.06em;
+      fill: #F1F5F9;
+      font-size: 14.5px;
+      letter-spacing: 0.05em;
     }
     .node-cn {
       font-family: "Songti SC", "STSong", "SimSun", Georgia, serif;
-      fill: #B5ADA0;
+      fill: #CBD5E1;
       font-size: 11.5px;
-      letter-spacing: 0.16em;
+      letter-spacing: 0.18em;
     }
     .node-desc {
       font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
-      fill: #7E8796;
-      font-size: 10px;
+      fill: #7C8DA6;
+      font-size: 9.8px;
       letter-spacing: 0.04em;
     }
-    @keyframes nodePulse {
-      0%, 100% { opacity: 0.35; transform: scale(1); }
-      50% { opacity: 0.85; transform: scale(1.18); }
+    @keyframes flowDash {
+      from { stroke-dashoffset: 220; }
+      to { stroke-dashoffset: 0; }
     }
-    .ring-1 { transform-origin: 105px 128px; animation: nodePulse 5.2s ease-in-out infinite; }
-    .ring-2 { transform-origin: 277px 96px; animation: nodePulse 5.8s ease-in-out 0.8s infinite; }
-    .ring-3 { transform-origin: 450px 140px; animation: nodePulse 5.0s ease-in-out 1.6s infinite; }
-    .ring-4 { transform-origin: 623px 96px; animation: nodePulse 6.1s ease-in-out 2.4s infinite; }
-    .ring-5 { transform-origin: 795px 128px; animation: nodePulse 5.5s ease-in-out 3.2s infinite; }
+    @keyframes flowDashRev {
+      from { stroke-dashoffset: 0; }
+      to { stroke-dashoffset: 260; }
+    }
+    @keyframes pulseOp {
+      0%, 100% { opacity: 0.22; }
+      50% { opacity: 0.85; }
+    }
+    .data-flow-1 { animation: flowDash 4.8s linear infinite; }
+    .data-flow-2 { animation: flowDashRev 7.2s linear infinite; }
+    .node-pulse-1 { animation: pulseOp 4.2s ease-in-out infinite; }
+    .node-pulse-2 { animation: pulseOp 5.4s ease-in-out 1.2s infinite; }
+    .node-pulse-3 { animation: pulseOp 4.8s ease-in-out 2.2s infinite; }
   </style>
 
-  <g clip-path="url(#atlas-clip-dark)">
-    <rect width="900" height="280" fill="url(#atlas-bg-dark)" />
-    <rect x="1" y="1" width="898" height="278" rx="12" fill="none" stroke="#C8A97E" stroke-opacity="0.16" stroke-width="1" />
+  <g clip-path="url(#atlas-clip)">
+    <rect width="960" height="360" fill="url(#atlas-bg)" />
+    <rect width="960" height="360" fill="url(#atlas-glow)" />
+
+    <!-- Polar background arcs -->
+    <circle cx="480" cy="174" r="140" fill="none" stroke="#38BDF8" stroke-opacity="0.06" stroke-width="0.8" />
+    <circle cx="480" cy="174" r="260" fill="none" stroke="#E2B979" stroke-opacity="0.06" stroke-width="0.8" stroke-dasharray="4 8" />
+    <circle cx="480" cy="174" r="380" fill="none" stroke="#818CF8" stroke-opacity="0.05" stroke-width="0.8" />
+
+    <circle class="twinkle-1" cx="49.6" cy="107.6" r="0.65" fill="#F8FAFC" fill-opacity="0.25" />
+    <circle cx="169.4" cy="271.4" r="0.97" fill="#38BDF8" fill-opacity="0.43" />
+    <circle cx="289.2" cy="144.0" r="1.29" fill="#E2B979" fill-opacity="0.61" />
+    <circle class="twinkle-4" cx="409.0" cy="307.8" r="1.61" fill="#818CF8" fill-opacity="0.79" />
+    <circle cx="528.8" cy="151.6" r="1.93" fill="#F8FAFC" fill-opacity="0.25" />
+    <circle cx="648.6" cy="315.5" r="0.65" fill="#38BDF8" fill-opacity="0.43" />
+    <circle class="twinkle-3" cx="768.4" cy="159.3" r="0.97" fill="#E2B979" fill-opacity="0.61" />
+    <circle cx="888.2" cy="323.1" r="1.29" fill="#818CF8" fill-opacity="0.79" />
+    <circle cx="88.0" cy="166.9" r="1.61" fill="#F8FAFC" fill-opacity="0.25" />
+    <circle class="twinkle-2" cx="207.8" cy="39.5" r="1.93" fill="#38BDF8" fill-opacity="0.43" />
+    <circle cx="327.6" cy="203.3" r="0.65" fill="#E2B979" fill-opacity="0.61" />
+    <circle cx="447.4" cy="47.2" r="0.97" fill="#818CF8" fill-opacity="0.79" />
+    <circle class="twinkle-1" cx="567.2" cy="211.0" r="1.29" fill="#F8FAFC" fill-opacity="0.25" />
+    <circle cx="687.0" cy="54.8" r="1.61" fill="#38BDF8" fill-opacity="0.43" />
+    <circle cx="806.8" cy="218.6" r="1.93" fill="#E2B979" fill-opacity="0.61" />
+    <circle class="twinkle-4" cx="926.6" cy="62.4" r="0.65" fill="#818CF8" fill-opacity="0.79" />
+    <circle cx="126.5" cy="255.0" r="0.97" fill="#F8FAFC" fill-opacity="0.25" />
+    <circle cx="246.3" cy="98.8" r="1.29" fill="#38BDF8" fill-opacity="0.43" />
+    <circle class="twinkle-3" cx="366.1" cy="262.7" r="1.61" fill="#E2B979" fill-opacity="0.61" />
+    <circle cx="485.9" cy="106.5" r="1.93" fill="#818CF8" fill-opacity="0.79" />
+    <circle cx="605.7" cy="270.3" r="0.65" fill="#F8FAFC" fill-opacity="0.25" />
+    <circle class="twinkle-2" cx="725.5" cy="114.1" r="0.97" fill="#38BDF8" fill-opacity="0.43" />
+    <circle cx="845.3" cy="277.9" r="1.29" fill="#E2B979" fill-opacity="0.61" />
+    <circle cx="45.1" cy="150.5" r="1.61" fill="#818CF8" fill-opacity="0.79" />
+    <circle class="twinkle-1" cx="164.9" cy="314.3" r="1.93" fill="#F8FAFC" fill-opacity="0.25" />
+    <circle cx="284.7" cy="158.2" r="0.65" fill="#38BDF8" fill-opacity="0.43" />
+    <circle cx="404.5" cy="322.0" r="0.97" fill="#E2B979" fill-opacity="0.61" />
+    <circle class="twinkle-4" cx="524.3" cy="165.8" r="1.29" fill="#818CF8" fill-opacity="0.79" />
+
+    <!-- Outer HUD Border -->
+    <rect x="12" y="12" width="936" height="336" rx="10" fill="none" stroke="#38BDF8" stroke-opacity="0.20" stroke-width="1" />
 
     <!-- Header -->
-    <text x="450" y="38" text-anchor="middle" class="kicker">CURATED ATLAS OF INQUIRY  ·  探索图谱</text>
-    <line x1="360" y1="49" x2="540" y2="49" stroke="#C8A97E" stroke-opacity="0.28" stroke-width="0.8" />
+    <text x="480" y="42" text-anchor="middle" class="kicker">NEURAL-COMPUTE CONSTELLATION  ·  智算探索星图</text>
+    <line x1="330" y1="54" x2="630" y2="54" stroke="#E2B979" stroke-opacity="0.35" stroke-width="0.8" />
+    <text x="40" y="42" class="sub-kicker">TOPOLOGY: DAG → TENSOR</text>
+    <text x="920" y="42" text-anchor="end" class="sub-kicker">NODES: 05 // ACTIVE</text>
 
-    <!-- Constellation arcs & connecting geometry -->
-    <path d="M105 128 Q 191 80, 277 96 T 450 140 T 623 96 T 795 128" fill="none" stroke="url(#conn-line-dark)" stroke-width="1.1" />
-    <path d="M105 128 L 277 96 L 450 140 L 623 96 L 795 128" fill="none" stroke="#8B9BB4" stroke-opacity="0.16" stroke-width="0.8" stroke-dasharray="2 5" />
 
-    <!-- Pillar I: Algorithms -->
+    <!-- Main Neural Conduits -->
+    <path d="M 110 162 C 175 110, 230 114, 295 114 C 360 114, 415 174, 480 174 C 545 174, 600 114, 665 114 C 730 114, 785 110, 850 162"
+          fill="none" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1.6" />
+    <!-- Animated flowing energy stream -->
+    <path class="data-flow-1"
+          d="M 110 162 C 175 110, 230 114, 295 114 C 360 114, 415 174, 480 174 C 545 174, 600 114, 665 114 C 730 114, 785 110, 850 162"
+          fill="none" stroke="#38BDF8" stroke-opacity="0.85" stroke-width="1.8" stroke-dasharray="14 96" />
+    <!-- Secondary Skip-Connection Harmonic Arcs -->
+    <path d="M 110 162 Q 295 225, 480 174 T 850 162"
+          fill="none" stroke="#E2B979" stroke-opacity="0.20" stroke-width="1.0" stroke-dasharray="3 6" />
+    <path class="data-flow-2" d="M 110 162 Q 295 225, 480 174 T 850 162"
+          fill="none" stroke="#E2B979" stroke-opacity="0.75" stroke-width="1.3" stroke-dasharray="10 120" />
+    <path d="M 295 114 Q 480 54, 665 114"
+          fill="none" stroke="#818CF8" stroke-opacity="0.28" stroke-width="1.0" stroke-dasharray="4 5" />
+    
+
+
     <g>
-      <circle class="ring-1" cx="105" cy="128" r="14" fill="none" stroke="#C8A97E" stroke-opacity="0.4" stroke-width="0.9" />
-      <circle cx="105" cy="128" r="4" fill="#F0EAE0" />
-      <text x="105" y="168" text-anchor="middle" class="roman">I</text>
-      <text x="105" y="190" text-anchor="middle" class="node-title">Algorithms</text>
-      <text x="105" y="210" text-anchor="middle" class="node-cn">算法与结构</text>
-      <text x="105" y="232" text-anchor="middle" class="node-desc">Elegance in complexity</text>
+      <circle class="node-pulse-1" cx="110" cy="162" r="31" fill="none" stroke="#38BDF8" stroke-opacity="0.30" stroke-width="0.9" stroke-dasharray="4 4" />
+      <polygon points="130.8,174.0 110.0,186.0 89.2,174.0 89.2,150.0 110.0,138.0 130.8,150.0" fill="#0C1222" fill-opacity="0.92" stroke="#38BDF8" stroke-opacity="0.75" stroke-width="1.2" />
+      <polygon points="110.0,150.0 120.4,168.0 99.6,168.0" fill="none" stroke="#F1F5F9" stroke-opacity="0.55" stroke-width="0.8" />
+      <circle cx="110" cy="162" r="3.6" fill="#38BDF8" />
+      <!-- Vertical telemetry stem -->
+      <line x1="110" y1="186" x2="110" y2="212" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="0.8" stroke-dasharray="2 3" />
+      <!-- Label Plaque -->
+      <text x="110" y="228" text-anchor="middle" class="roman" fill="#38BDF8">01 // I</text>
+      <text x="110" y="250" text-anchor="middle" class="node-en">Algorithms</text>
+      <text x="110" y="270" text-anchor="middle" class="node-cn">算法与结构</text>
+      <text x="110" y="288" text-anchor="middle" class="node-desc">Complexity &amp; Graphs</text>
+    </g>
+    <g>
+      <circle class="node-pulse-2" cx="295" cy="114" r="31" fill="none" stroke="#E2B979" stroke-opacity="0.30" stroke-width="0.9" stroke-dasharray="4 4" />
+      <polygon points="315.8,126.0 295.0,138.0 274.2,126.0 274.2,102.0 295.0,90.0 315.8,102.0" fill="#0C1222" fill-opacity="0.92" stroke="#E2B979" stroke-opacity="0.75" stroke-width="1.2" />
+      <polygon points="295.0,102.0 305.4,120.0 284.6,120.0" fill="none" stroke="#F1F5F9" stroke-opacity="0.55" stroke-width="0.8" />
+      <circle cx="295" cy="114" r="3.6" fill="#E2B979" />
+      <!-- Vertical telemetry stem -->
+      <line x1="295" y1="138" x2="295" y2="212" stroke="#E2B979" stroke-opacity="0.35" stroke-width="0.8" stroke-dasharray="2 3" />
+      <!-- Label Plaque -->
+      <text x="295" y="228" text-anchor="middle" class="roman" fill="#E2B979">02 // II</text>
+      <text x="295" y="250" text-anchor="middle" class="node-en">Compilation</text>
+      <text x="295" y="270" text-anchor="middle" class="node-cn">编译原理</text>
+      <text x="295" y="288" text-anchor="middle" class="node-desc">Syntax to Silicon</text>
+    </g>
+    <g>
+      <circle class="node-pulse-3" cx="480" cy="174" r="31" fill="none" stroke="#818CF8" stroke-opacity="0.30" stroke-width="0.9" stroke-dasharray="4 4" />
+      <polygon points="500.8,186.0 480.0,198.0 459.2,186.0 459.2,162.0 480.0,150.0 500.8,162.0" fill="#0C1222" fill-opacity="0.92" stroke="#818CF8" stroke-opacity="0.75" stroke-width="1.2" />
+      <polygon points="480.0,162.0 490.4,180.0 469.6,180.0" fill="none" stroke="#F1F5F9" stroke-opacity="0.55" stroke-width="0.8" />
+      <circle cx="480" cy="174" r="3.6" fill="#818CF8" />
+      <!-- Vertical telemetry stem -->
+      <line x1="480" y1="198" x2="480" y2="222" stroke="#818CF8" stroke-opacity="0.35" stroke-width="0.8" stroke-dasharray="2 3" />
+      <!-- Label Plaque -->
+      <text x="480" y="238" text-anchor="middle" class="roman" fill="#818CF8">03 // III</text>
+      <text x="480" y="260" text-anchor="middle" class="node-en">Parallelism</text>
+      <text x="480" y="280" text-anchor="middle" class="node-cn">并行计算</text>
+      <text x="480" y="298" text-anchor="middle" class="node-desc">Concurrent Symphony</text>
+    </g>
+    <g>
+      <circle class="node-pulse-1" cx="665" cy="114" r="31" fill="none" stroke="#E2B979" stroke-opacity="0.30" stroke-width="0.9" stroke-dasharray="4 4" />
+      <polygon points="685.8,126.0 665.0,138.0 644.2,126.0 644.2,102.0 665.0,90.0 685.8,102.0" fill="#0C1222" fill-opacity="0.92" stroke="#E2B979" stroke-opacity="0.75" stroke-width="1.2" />
+      <polygon points="665.0,102.0 675.4,120.0 654.6,120.0" fill="none" stroke="#F1F5F9" stroke-opacity="0.55" stroke-width="0.8" />
+      <circle cx="665" cy="114" r="3.6" fill="#E2B979" />
+      <!-- Vertical telemetry stem -->
+      <line x1="665" y1="138" x2="665" y2="212" stroke="#E2B979" stroke-opacity="0.35" stroke-width="0.8" stroke-dasharray="2 3" />
+      <!-- Label Plaque -->
+      <text x="665" y="228" text-anchor="middle" class="roman" fill="#E2B979">04 // IV</text>
+      <text x="665" y="250" text-anchor="middle" class="node-en">Machine Learning</text>
+      <text x="665" y="270" text-anchor="middle" class="node-cn">机器学习</text>
+      <text x="665" y="288" text-anchor="middle" class="node-desc">Manifold Dynamics</text>
+    </g>
+    <g>
+      <circle class="node-pulse-2" cx="850" cy="162" r="31" fill="none" stroke="#38BDF8" stroke-opacity="0.30" stroke-width="0.9" stroke-dasharray="4 4" />
+      <polygon points="870.8,174.0 850.0,186.0 829.2,174.0 829.2,150.0 850.0,138.0 870.8,150.0" fill="#0C1222" fill-opacity="0.92" stroke="#38BDF8" stroke-opacity="0.75" stroke-width="1.2" />
+      <polygon points="850.0,150.0 860.4,168.0 839.6,168.0" fill="none" stroke="#F1F5F9" stroke-opacity="0.55" stroke-width="0.8" />
+      <circle cx="850" cy="162" r="3.6" fill="#38BDF8" />
+      <!-- Vertical telemetry stem -->
+      <line x1="850" y1="186" x2="850" y2="212" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="0.8" stroke-dasharray="2 3" />
+      <!-- Label Plaque -->
+      <text x="850" y="228" text-anchor="middle" class="roman" fill="#38BDF8">05 // V</text>
+      <text x="850" y="250" text-anchor="middle" class="node-en">LLMs</text>
+      <text x="850" y="270" text-anchor="middle" class="node-cn">大语言模型</text>
+      <text x="850" y="288" text-anchor="middle" class="node-desc">Emergent Reasoning</text>
     </g>
 
-    <!-- Pillar II: Compilation -->
-    <g>
-      <circle class="ring-2" cx="277" cy="96" r="14" fill="none" stroke="#C8A97E" stroke-opacity="0.4" stroke-width="0.9" />
-      <circle cx="277" cy="96" r="4" fill="#F0EAE0" />
-      <text x="277" y="168" text-anchor="middle" class="roman">II</text>
-      <text x="277" y="190" text-anchor="middle" class="node-title">Compilation</text>
-      <text x="277" y="210" text-anchor="middle" class="node-cn">编译原理</text>
-      <text x="277" y="232" text-anchor="middle" class="node-desc">Language to machine</text>
-    </g>
-
-    <!-- Pillar III: Parallelism -->
-    <g>
-      <circle class="ring-3" cx="450" cy="140" r="16" fill="none" stroke="#E6D5B8" stroke-opacity="0.55" stroke-width="1" />
-      <circle cx="450" cy="140" r="5" fill="#C8A97E" />
-      <text x="450" y="178" text-anchor="middle" class="roman">III</text>
-      <text x="450" y="200" text-anchor="middle" class="node-title">Parallelism</text>
-      <text x="450" y="220" text-anchor="middle" class="node-cn">并行计算</text>
-      <text x="450" y="242" text-anchor="middle" class="node-desc">Symphony of threads</text>
-    </g>
-
-    <!-- Pillar IV: Machine Learning -->
-    <g>
-      <circle class="ring-4" cx="623" cy="96" r="14" fill="none" stroke="#C8A97E" stroke-opacity="0.4" stroke-width="0.9" />
-      <circle cx="623" cy="96" r="4" fill="#F0EAE0" />
-      <text x="623" y="168" text-anchor="middle" class="roman">IV</text>
-      <text x="623" y="190" text-anchor="middle" class="node-title">Machine Learning</text>
-      <text x="623" y="210" text-anchor="middle" class="node-cn">机器学习</text>
-      <text x="623" y="232" text-anchor="middle" class="node-desc">Patterns in manifolds</text>
-    </g>
-
-    <!-- Pillar V: LLMs -->
-    <g>
-      <circle class="ring-5" cx="795" cy="128" r="14" fill="none" stroke="#C8A97E" stroke-opacity="0.4" stroke-width="0.9" />
-      <circle cx="795" cy="128" r="4" fill="#F0EAE0" />
-      <text x="795" y="168" text-anchor="middle" class="roman">V</text>
-      <text x="795" y="190" text-anchor="middle" class="node-title">LLMs</text>
-      <text x="795" y="210" text-anchor="middle" class="node-cn">大语言模型</text>
-      <text x="795" y="232" text-anchor="middle" class="node-desc">Emergent reasoning</text>
-    </g>
+    <!-- Bottom Telemetry Footer -->
+    <text x="40" y="338" class="sub-kicker">SYNAPSE_BANDWIDTH: OPTIMAL</text>
+    <text x="920" y="338" text-anchor="end" class="sub-kicker">EMERGENCE_PROBABILITY: 0.997</text>
   </g>
 </svg>

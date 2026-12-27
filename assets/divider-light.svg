@@ -1,15 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 28" width="900" height="28" role="presentation">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 34" width="960" height="34" role="presentation">
   <defs>
-    <linearGradient id="div-light" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#8C6D46" stop-opacity="0" />
-      <stop offset="42%" stop-color="#8C6D46" stop-opacity="0.35" />
-      <stop offset="50%" stop-color="#2C3038" stop-opacity="0.6" />
-      <stop offset="58%" stop-color="#8C6D46" stop-opacity="0.35" />
-      <stop offset="100%" stop-color="#8C6D46" stop-opacity="0" />
+    <linearGradient id="div-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0" />
+      <stop offset="32%" stop-color="#0284C7" stop-opacity="0.42" />
+      <stop offset="50%" stop-color="#9A6F38" stop-opacity="0.88" />
+      <stop offset="68%" stop-color="#4F46E5" stop-opacity="0.42" />
+      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0" />
     </linearGradient>
   </defs>
-  <line x1="60" y1="14" x2="432" y2="14" stroke="url(#div-light)" stroke-width="0.9" />
-  <polygon points="450,8 456,14 450,20 444,14" fill="none" stroke="#8C6D46" stroke-opacity="0.75" stroke-width="1" />
-  <circle cx="450" cy="14" r="1.6" fill="#B5483A" />
-  <line x1="468" y1="14" x2="840" y2="14" stroke="url(#div-light)" stroke-width="0.9" />
+  <line x1="40" y1="17" x2="452" y2="17" stroke="url(#div-grad)" stroke-width="1" />
+  <line x1="508" y1="17" x2="920" y2="17" stroke="url(#div-grad)" stroke-width="1" />
+  <!-- Flanking telemetry ticks -->
+  <line x1="428" y1="13" x2="428" y2="21" stroke="#0284C7" stroke-opacity="0.55" stroke-width="1" />
+  <line x1="436" y1="14" x2="436" y2="20" stroke="#9A6F38" stroke-opacity="0.55" stroke-width="1" />
+  <line x1="524" y1="14" x2="524" y2="20" stroke="#9A6F38" stroke-opacity="0.55" stroke-width="1" />
+  <line x1="532" y1="13" x2="532" y2="21" stroke="#4F46E5" stroke-opacity="0.55" stroke-width="1" />
+  <!-- Central Quantum Reticle -->
+  <polygon points="480,6 491,17 480,28 469,17" fill="none" stroke="#9A6F38" stroke-opacity="0.85" stroke-width="1.1" />
+  <circle cx="480" cy="17" r="2.6" fill="#0284C7" />
 </svg>
